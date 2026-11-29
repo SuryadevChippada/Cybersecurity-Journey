@@ -1,7 +1,5 @@
 # Linux Fundamentals — NDG Linux Unhatched
 
-> My Linux learning notes as part of my cybersecurity journey.
-
 ## Overview
 
 Before taking NDG Linux Unhatched, I was already familiar with Linux and everyday terminal commands such as `cd` and `ls`. I used this course to reinforce that foundation, fill gaps in my understanding and expand my knowledge of Linux system administration. In particular, I explored file permissions and ownership, administrative privileges, process inspection, network troubleshooting, package management, regular expressions, output redirection and terminal-based text editing. These notes document both the concepts I revisited and the knowledge I developed further as part of my cybersecurity journey.
