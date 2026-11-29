@@ -5,7 +5,6 @@
 **Learn · Understand · Apply**
 
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-fb4934?style=flat-square&labelColor=282828)
-![90 Days](https://img.shields.io/badge/90_Days-fabd2f?style=flat-square&labelColor=282828)
 ![Learning](https://img.shields.io/badge/Learning-b8bb26?style=flat-square&labelColor=282828)
 
 </div>
