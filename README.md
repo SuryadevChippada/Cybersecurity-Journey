@@ -16,16 +16,16 @@ My personal cybersecurity learning journey as a Computer Science student at Tech
 
 ## Learning Roadmap
 
-- <img src="https://img.shields.io/badge/%20-83a598?style=flat-square" alt="" height="14">&nbsp; [**Day 1–7: Network+**](01-Network%2B/)
-- <img src="https://img.shields.io/badge/%20-fb4934?style=flat-square" alt="" height="14">&nbsp; [**Day 8–14: Security+**](02-Security%2B/)
-- <img src="https://img.shields.io/badge/%20-fabd2f?style=flat-square" alt="" height="14">&nbsp; [**Day 15–28: Linux**](03-Linux/)
-- <img src="https://img.shields.io/badge/%20-b8bb26?style=flat-square" alt="" height="14">&nbsp; [**Day 29–42: Python**](04-Python/)
-- <img src="https://img.shields.io/badge/%20-8ec07c?style=flat-square" alt="" height="14">&nbsp; [**Day 43–56: Traffic Analysis**](05-Traffic-Analysis/)
-- <img src="https://img.shields.io/badge/%20-fe8019?style=flat-square" alt="" height="14">&nbsp; [**Day 57–63: Git**](06-Git/)
-- <img src="https://img.shields.io/badge/%20-d3869b?style=flat-square" alt="" height="14">&nbsp; [**Day 64–70: ELK**](07-ELK/)
-- <img src="https://img.shields.io/badge/%20-83a598?style=flat-square" alt="" height="14">&nbsp; [**Day 71–77: Cloud Platforms (GCP, AWS or Azure)**](08-Cloud-Platforms/)
-- <img src="https://img.shields.io/badge/%20-b8bb26?style=flat-square" alt="" height="14">&nbsp; [**Day 78–84: Review and Practice**](09-Review-and-Practice/)
-- <img src="https://img.shields.io/badge/%20-fb4934?style=flat-square" alt="" height="14">&nbsp; [**Day 85–90: Hacking**](10-Hacking/)
+- <img src="https://img.shields.io/badge/%20-83a598?style=flat-square" alt="" height="14">&nbsp; [**Network+**](01-Network%2B/)
+- <img src="https://img.shields.io/badge/%20-fb4934?style=flat-square" alt="" height="14">&nbsp; [**Security+**](02-Security%2B/)
+- <img src="https://img.shields.io/badge/%20-fabd2f?style=flat-square" alt="" height="14">&nbsp; [**Linux**](03-Linux/)
+- <img src="https://img.shields.io/badge/%20-b8bb26?style=flat-square" alt="" height="14">&nbsp; [**Python**](04-Python/)
+- <img src="https://img.shields.io/badge/%20-8ec07c?style=flat-square" alt="" height="14">&nbsp; [**Traffic Analysis**](05-Traffic-Analysis/)
+- <img src="https://img.shields.io/badge/%20-fe8019?style=flat-square" alt="" height="14">&nbsp; [**Git**](06-Git/)
+- <img src="https://img.shields.io/badge/%20-d3869b?style=flat-square" alt="" height="14">&nbsp; [**ELK**](07-ELK/)
+- <img src="https://img.shields.io/badge/%20-83a598?style=flat-square" alt="" height="14">&nbsp; [**Cloud Platforms (GCP, AWS or Azure)**](08-Cloud-Platforms/)
+- <img src="https://img.shields.io/badge/%20-b8bb26?style=flat-square" alt="" height="14">&nbsp; [**Review and Practice**](09-Review-and-Practice/)
+- <img src="https://img.shields.io/badge/%20-fb4934?style=flat-square" alt="" height="14">&nbsp; [**Hacking**](10-Hacking/)
 
 ## Resources
 
