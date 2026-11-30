@@ -50,8 +50,8 @@ My initial configuration looked like this:
 
 ```ssh-config
 Host cyberlab
-    HostName VM_IP_ADDRESS
-    User surya
+    HostName <VM_IP_ADDRESS>
+    User <USERNAME>
     Port 22
 ```
 
@@ -112,8 +112,8 @@ I updated the SSH configuration on my Mac to use the newly generated key automat
 
 ```ssh-config
 Host cyberlab
-    HostName VM_IP_ADDRESS
-    User surya
+    HostName <VM_IP_ADDRESS>
+    User <USERNAME>
     Port 22
     IdentityFile ~/.ssh/cyberlab_ed25519
     IdentitiesOnly yes
