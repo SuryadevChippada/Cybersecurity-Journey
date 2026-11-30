@@ -10,9 +10,7 @@
 
 As part of my cybersecurity journey, I decided to build my own Linux home lab where I could put what I learn into practice.
 
-I already had some experience with Linux and the command line, but I wanted to go beyond basic commands and understand how to set up, manage and secure a Linux server myself.
-
-I started by setting up an Ubuntu Server virtual machine on my Mac using UTM. From there, I configured remote access, SSH authentication, firewall rules and a dedicated workspace for my future cybersecurity projects.
+I set up an Ubuntu Server virtual machine on my Mac using UTM, configured secure remote access, implemented firewall rules and created a dedicated workspace for my future cybersecurity projects.
 
 This lab will grow alongside my cybersecurity knowledge as I explore different tools, technologies and security concepts.
 
@@ -94,7 +92,7 @@ I verified the SSH configuration, checked the active firewall rules and inspecte
 
 ## Workspace
 
-I organized my lab into separate directories so I can keep my future exercises, scripts, projects and reports in one place.
+I organized my lab into separate directories to keep my exercises, scripts, projects and reports in one place.
 
 ```text
 Cybersecurity/
@@ -123,10 +121,6 @@ I'm documenting the setup process, including the commands I used, the problems I
 | [07 - Backup and Recovery](07-Backup-and-Recovery.md) | VM backup and restoration |
 
 ## What I Learned
-
-Building this lab helped me understand several concepts that I had previously only encountered in theory or through basic Linux usage.
-
-Some of the main things I explored were:
 
 - Linux server administration
 - Virtualization and virtual networking
@@ -157,4 +151,4 @@ The current lab uses shared networking for internet access and general learning.
 
 ---
 
-This is the starting point of my hands-on cybersecurity journey. I'll continue updating this project as I learn more, experiment with new tools and build practical experience.
+I'll continue updating this project as I explore new tools, complete practical exercises and build further cybersecurity projects.
