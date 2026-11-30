@@ -69,7 +69,7 @@ macOS
 - [x] Inspected network interfaces, routing and listening ports.
 - [x] Verified the virtual network configuration.
 - [x] Created a dedicated cybersecurity workspace.
-- [ ] Create a clean VM backup.
+- [x] Create a clean VM backup.
 - [ ] Set up a fully isolated testing environment.
 
 ## Security Configuration
