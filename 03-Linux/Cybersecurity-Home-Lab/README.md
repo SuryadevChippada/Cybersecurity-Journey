@@ -1,92 +1,100 @@
-
 # Cybersecurity Home Lab
 
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04_LTS-d65d0e?style=flat-square&logo=ubuntu&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-ARM64-d79921?style=flat-square&logo=linux&logoColor=white)
 ![SSH](https://img.shields.io/badge/SSH-ED25519-689d6a?style=flat-square)
 ![Firewall](https://img.shields.io/badge/Firewall-UFW-458588?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Active-98971a?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Ongoing-98971a?style=flat-square)
 
-## Overview
+## About
 
-I built a personal cybersecurity home lab to develop practical experience in Linux system administration, networking and system security.
+As part of my cybersecurity journey, I decided to build my own Linux home lab where I could put what I learn into practice.
 
-The environment consists of an Ubuntu Server virtual machine running through UTM on macOS, with secure remote access, firewall protection and a dedicated workspace for future cybersecurity projects.
+I already had some experience with Linux and the command line, but I wanted to go beyond basic commands and understand how to set up, manage and secure a Linux server myself.
 
-## Objectives
+I started by setting up an Ubuntu Server virtual machine on my Mac using UTM. From there, I configured remote access, SSH authentication, firewall rules and a dedicated workspace for my future cybersecurity projects.
 
-- Build a dedicated Linux learning environment.
-- Understand virtual machines and virtual networking.
-- Configure secure remote access using SSH.
-- Implement key-based authentication.
-- Harden SSH server configuration.
-- Configure and verify firewall policies.
-- Develop practical troubleshooting skills.
+This lab will grow alongside my cybersecurity knowledge as I explore different tools, technologies and security concepts.
 
-## Environment
+## My Setup
 
 | Component | Configuration |
 |---|---|
+| Host Machine | Apple M4 |
 | Host OS | macOS |
-| Architecture | Apple Silicon ARM64 |
 | Virtualization | UTM / QEMU |
 | Guest OS | Ubuntu Server 24.04 LTS |
+| Architecture | ARM64 |
 | Hostname | cyberlab |
-| Network | Shared Network (NAT) |
+| Networking | Shared Network (NAT) |
 | Remote Access | OpenSSH |
 | Authentication | ED25519 |
 | Firewall | UFW |
+| Terminal | Ghostty |
 | Shell | Zsh |
 | Prompt | Starship |
-| Terminal | Ghostty |
 | Theme | Gruvbox |
 
-## Architecture
+## Lab Architecture
 
 ```text
-macOS Host
-    |
-    | SSH / ED25519
-    |
-UTM Virtual Network
-    |
-    | TCP Port 22
-    |
-UFW Firewall
-    |
-Ubuntu Server
-    |
-Cybersecurity Workspace
+macOS
+  │
+  ├── Ghostty Terminal
+  │       │
+  │       └── SSH (ED25519)
+  │               │
+  └── UTM         │
+       │          │
+       └── Ubuntu Server
+             ├── OpenSSH
+             ├── UFW Firewall
+             ├── Security Tools
+             └── Cybersecurity Workspace
 ```
 
-## Security Implementation
+## What I've Done So Far
 
-| Security Control | Status |
+- [x] Installed Ubuntu Server on UTM.
+- [x] Updated the system and installed essential packages.
+- [x] Configured Zsh, Starship and the Gruvbox theme.
+- [x] Set up remote access through SSH.
+- [x] Configured an SSH connection alias.
+- [x] Generated an ED25519 SSH key pair.
+- [x] Configured key-based authentication.
+- [x] Disabled SSH password authentication.
+- [x] Disabled remote root login.
+- [x] Limited SSH authentication attempts.
+- [x] Configured and enabled the UFW firewall.
+- [x] Inspected network interfaces, routing and listening ports.
+- [x] Verified the virtual network configuration.
+- [x] Created a dedicated cybersecurity workspace.
+- [ ] Create a clean VM backup.
+- [ ] Set up a fully isolated testing environment.
+
+## Security Configuration
+
+I wanted to understand how to secure a Linux server rather than simply get it running.
+
+| Security Control | Configuration |
 |---|---|
-| SSH key-based authentication | Implemented |
-| SSH password authentication disabled | Implemented |
-| Root SSH login disabled | Implemented |
-| Empty passwords disabled | Implemented |
-| Authentication attempts limited | Implemented |
-| UFW firewall enabled | Implemented |
-| Default incoming traffic denied | Implemented |
-| Network services inspected | Implemented |
-| Clean VM backup | Pending |
-| Fully isolated testing network | Future improvement |
+| SSH authentication | Key-based |
+| Password authentication | Disabled |
+| Root SSH login | Disabled |
+| Empty passwords | Disabled |
+| Keyboard-interactive authentication | Disabled |
+| Maximum authentication attempts | 3 |
+| Firewall | Active |
+| Default incoming traffic | Deny |
+| Default outgoing traffic | Allow |
+| SSH port | 22/TCP |
+| Firewall logging | Enabled |
 
-## Documentation
+I verified the SSH configuration, checked the active firewall rules and inspected the services listening on the server.
 
-| Section | Documentation |
-|---|---|
-| Environment Setup | [View](01-Environment-Setup.md) |
-| SSH Configuration | [View](02-SSH-Configuration.md) |
-| SSH Hardening | [View](03-SSH-Hardening.md) |
-| Firewall Configuration | [View](04-Firewall-Configuration.md) |
-| Network Configuration | [View](05-Network-Configuration.md) |
-| Troubleshooting | [View](06-Troubleshooting.md) |
-| Backup and Recovery | [View](07-Backup-and-Recovery.md) |
+## Workspace
 
-## Lab Workspace
+I organized my lab into separate directories so I can keep my future exercises, scripts, projects and reports in one place.
 
 ```text
 Cybersecurity/
@@ -100,27 +108,53 @@ Cybersecurity/
 └── Wordlists/
 ```
 
-## Knowledge Gained
+## Project Documentation
 
-Through this project, I expanded my practical understanding of:
+I'm documenting the setup process, including the commands I used, the problems I encountered and how I resolved them.
 
-- Linux system administration
+| Documentation | Topic |
+|---|---|
+| [01 - Environment Setup](01-Environment-Setup.md) | Ubuntu, UTM and terminal configuration |
+| [02 - SSH Configuration](02-SSH-Configuration.md) | Remote access and SSH keys |
+| [03 - SSH Hardening](03-SSH-Hardening.md) | Securing remote access |
+| [04 - Firewall Configuration](04-Firewall-Configuration.md) | UFW rules and verification |
+| [05 - Network Configuration](05-Network-Configuration.md) | Virtual networking and network services |
+| [06 - Troubleshooting](06-Troubleshooting.md) | Problems encountered during setup |
+| [07 - Backup and Recovery](07-Backup-and-Recovery.md) | VM backup and restoration |
+
+## What I Learned
+
+Building this lab helped me understand several concepts that I had previously only encountered in theory or through basic Linux usage.
+
+Some of the main things I explored were:
+
+- Linux server administration
 - Virtualization and virtual networking
-- Public-key authentication
-- SSH server hardening
-- Firewall management
-- Network interfaces and routing
-- Network service enumeration
-- Terminal compatibility and troubleshooting
+- SSH and public-key authentication
+- Server hardening
+- Firewall rules and network access control
+- IP addresses, network interfaces and routing
+- Listening ports and network services
+- Linux configuration files
+- Technical troubleshooting
 
-## Future Improvements
+One of the problems I encountered was a terminal compatibility issue between Ghostty and Ubuntu. Instead of switching terminals, I worked through the issue and installed the required terminal definition system-wide.
 
-- Create a clean virtual machine backup.
-- Configure an isolated network for security experiments.
-- Implement system logging and monitoring.
-- Perform authorized vulnerability assessments.
-- Automate administrative tasks using Bash and Python.
+## What's Next?
 
-## Conclusion
+I plan to use this environment to explore:
 
-This project establishes the foundation for my practical cybersecurity learning. I will continue expanding the environment as I develop my knowledge of networking, defensive security, penetration testing and security automation.
+- Networking and traffic analysis
+- Linux security and permissions
+- Bash and Python scripting
+- System logging and monitoring
+- Vulnerability assessment
+- Capture the Flag challenges
+- Security automation
+- Defensive and offensive security fundamentals
+
+The current lab uses shared networking for internet access and general learning. I plan to create a separate, isolated environment before working with potentially dangerous software or intentionally vulnerable systems.
+
+---
+
+This is the starting point of my hands-on cybersecurity journey. I'll continue updating this project as I learn more, experiment with new tools and build practical experience.
