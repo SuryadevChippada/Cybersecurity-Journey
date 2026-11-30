@@ -31,7 +31,7 @@ ip -br addr
 From my Mac, I connected to Ubuntu using:
 
 ```bash
-ssh surya@192.168.64.2
+ssh USERNAME@VM_IP_ADDRESS
 ```
 
 Initially, I authenticated using my Ubuntu user password.
@@ -50,7 +50,7 @@ My initial configuration looked like this:
 
 ```ssh-config
 Host cyberlab
-    HostName 192.168.64.2
+    HostName VM_IP_ADDRESS
     User surya
     Port 22
 ```
@@ -112,7 +112,7 @@ I updated the SSH configuration on my Mac to use the newly generated key automat
 
 ```ssh-config
 Host cyberlab
-    HostName 192.168.64.2
+    HostName VM_IP_ADDRESS
     User surya
     Port 22
     IdentityFile ~/.ssh/cyberlab_ed25519
