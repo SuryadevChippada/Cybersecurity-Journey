@@ -84,7 +84,7 @@ starship preset gruvbox-rainbow -o ~/.config/starship.toml
 I also customized the prompt to display my username and the server hostname.
 
 ```text
-surya@cyberlab
+user@cyberlab
 ```
 
 This makes it easier to recognize whether I am working on my Mac or inside my Ubuntu server, especially when I have multiple terminal sessions open.
