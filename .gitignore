@@ -15,5 +15,43 @@ venv/
 
 # Secrets and local files
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# SSH credentials
+.ssh/
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+cyberlab_ed25519
+ssh_host_*_key
+
+# Network packet captures
 *.pcap
 *.pcapng
+
+# Virtual machine files
+*.utm/
+*.qcow2
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.iso
+
+# Shell history
+.bash_history
+.zsh_history
+.python_history
+
+# Logs
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*.old
