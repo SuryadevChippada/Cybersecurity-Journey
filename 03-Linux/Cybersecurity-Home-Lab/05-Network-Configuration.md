@@ -27,12 +27,12 @@ The loopback interface allows applications running on the server to communicate 
 
 | Component | Address |
 |---|---|
-| Ubuntu Server | 192.168.64.2 |
-| Virtual Gateway | 192.168.64.1 |
-| Subnet | 192.168.64.0/24 |
+| Ubuntu Server | 10.10.10.2 |
+| Virtual Gateway | 10.10.10.1 |
+| Subnet | 10.10.10.0/24 |
 | Address Assignment | DHCP |
 
-The IP address assigned to my Ubuntu server belongs to a private IPv4 address range.
+> IP addresses have been replaced with illustrative private addresses for privacy.
 
 Since the address is assigned through DHCP, it may change in the future. If that happens, I will need to update my SSH configuration.
 
@@ -101,11 +101,11 @@ I kept the existing configuration because it provides internet access and allows
                      |
               UTM Shared Network
                      |
-           Gateway: 192.168.64.1
+             Gateway: 10.10.10.1
                      |
            Virtual Ethernet Interface
                      |
-            Ubuntu: 192.168.64.2
+             Ubuntu: 10.10.10.2
                      |
                  UFW Firewall
                      |
@@ -144,7 +144,7 @@ Before working with intentionally vulnerable machines or potentially malicious s
 | `ss -tuln` | Inspect listening TCP and UDP sockets |
 | `sudo ss -tulnp` | Identify associated processes |
 | `hostname -I` | Display assigned IP addresses |
-| `ping -c 4 192.168.64.1` | Test connectivity to the virtual gateway |
+| `ping -c 4 GATEWAY_IP` | Test connectivity to the virtual gateway |
 
 ## What I Learned
 
