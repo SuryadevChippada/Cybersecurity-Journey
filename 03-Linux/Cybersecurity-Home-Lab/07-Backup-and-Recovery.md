@@ -163,7 +163,3 @@ As my lab grows, I plan to explore:
 Maintaining a recovery strategy is important because I want to be able to experiment without permanently losing my working environment.
 
 Once I have created and tested my clean backup, I will update this document with the actual results.
-
----
-
-[Previous: Troubleshooting](06-Troubleshooting.md) | [Project Overview](README.md)

@@ -137,7 +137,3 @@ I will expand this structure whenever I need something new.
 ## Current State
 
 The Ubuntu Server environment is running successfully and can be accessed directly from my Mac.
-
----
-
-[Back to Project Overview](README.md) | [Next: SSH Configuration](02-SSH-Configuration.md)

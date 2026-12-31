@@ -144,7 +144,3 @@ The firewall also allows outgoing traffic, so it does not provide complete netwo
 ## Result
 
 My Ubuntu server now has an active firewall that blocks unsolicited incoming traffic while maintaining SSH access and internet connectivity.
-
----
-
-[Previous: SSH Hardening](03-SSH-Hardening.md) | [Project Overview](README.md) | [Next: Network Configuration](05-Network-Configuration.md)

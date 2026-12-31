@@ -1,3 +1,7 @@
+---
+icon: bookmark
+---
+
 # Learning Resources
 
 ## Primary Roadmap
@@ -7,7 +11,3 @@
 ## Additional Resources
 
 <!-- Add resources here. -->
-
----
-
-[← Back to Main README](README.md)

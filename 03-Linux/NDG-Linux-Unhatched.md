@@ -4,26 +4,6 @@
 
 Before taking NDG Linux Unhatched, I was already familiar with Linux and everyday terminal commands such as `cd` and `ls`. I used this course to reinforce that foundation, fill gaps in my understanding and expand my knowledge of Linux system administration. In particular, I explored file permissions and ownership, administrative privileges, process inspection, network troubleshooting, package management, regular expressions, output redirection and terminal-based text editing. These notes document both the concepts I revisited and the knowledge I developed further as part of my cybersecurity journey.
 
-## Contents
-
-- [Command Line Fundamentals](#command-line-fundamentals)
-- [Filesystem Navigation](#filesystem-navigation)
-- [Listing Files](#listing-files)
-- [Administrative Access](#administrative-access)
-- [Permissions and Ownership](#permissions-and-ownership)
-- [File Management](#file-management)
-- [Filtering and Regular Expressions](#filtering-and-regular-expressions)
-- [System Shutdown](#system-shutdown)
-- [Networking](#networking)
-- [Processes](#processes)
-- [Package Management](#package-management)
-- [User Passwords](#user-passwords)
-- [Input and Output Redirection](#input-and-output-redirection)
-- [Text Editing with vi](#text-editing-with-vi)
-- [Key Takeaways](#key-takeaways)
-
----
-
 ## Command Line Fundamentals
 
 I revisited the difference between a graphical user interface (GUI) and a command line interface (CLI). The CLI is particularly useful for administering servers, small devices and Linux systems that do not have a graphical desktop.

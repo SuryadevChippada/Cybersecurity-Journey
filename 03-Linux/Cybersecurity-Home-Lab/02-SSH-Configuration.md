@@ -197,7 +197,3 @@ ssh cyberlab
 ```
 
 With key-based authentication working, I moved on to hardening the SSH server and restricting unnecessary authentication methods.
-
----
-
-[Previous: Environment Setup](01-Environment-Setup.md) | [Project Overview](README.md) | [Next: SSH Hardening](03-SSH-Hardening.md)

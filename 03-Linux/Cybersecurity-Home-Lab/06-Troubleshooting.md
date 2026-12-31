@@ -227,7 +227,3 @@ Troubleshooting was one of the more useful parts of setting up this lab.
 Rather than reinstalling the system or switching tools whenever something failed, I worked through the individual problems and verified the solutions.
 
 I will continue adding to this document whenever I encounter new issues while working in my lab.
-
----
-
-[Previous: Network Configuration](05-Network-Configuration.md) | [Project Overview](README.md) | [Next: Backup and Recovery](07-Backup-and-Recovery.md)

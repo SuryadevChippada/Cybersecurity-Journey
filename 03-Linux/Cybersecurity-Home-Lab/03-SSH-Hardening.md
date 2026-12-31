@@ -179,7 +179,3 @@ I also need to maintain a recovery method in case I lose access to my SSH key. S
 My Ubuntu server now uses key-based SSH authentication, with password authentication and direct root login disabled.
 
 With remote access secured, I moved on to configuring the firewall to control incoming and outgoing network traffic.
-
----
-
-[Previous: SSH Configuration](02-SSH-Configuration.md) | [Project Overview](README.md) | [Next: Firewall Configuration](04-Firewall-Configuration.md)

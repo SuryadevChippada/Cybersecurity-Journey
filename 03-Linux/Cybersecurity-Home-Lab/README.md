@@ -1,11 +1,5 @@
 # Cybersecurity Home Lab
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04_LTS-d65d0e?style=flat-square&logo=ubuntu&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-ARM64-d79921?style=flat-square&logo=linux&logoColor=white)
-![SSH](https://img.shields.io/badge/SSH-ED25519-689d6a?style=flat-square)
-![Firewall](https://img.shields.io/badge/Firewall-UFW-458588?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Ongoing-98971a?style=flat-square)
-
 ## About
 
 As part of my cybersecurity journey, I decided to build my own Linux home lab where I could put what I learn into practice.
@@ -32,6 +26,7 @@ This lab will grow alongside my cybersecurity knowledge as I explore different t
 | Shell | Zsh |
 | Prompt | Starship |
 | Theme | Gruvbox |
+| Status | Ongoing |
 
 ## Lab Architecture
 

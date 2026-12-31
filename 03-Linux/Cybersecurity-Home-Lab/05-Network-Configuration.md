@@ -162,7 +162,3 @@ Before working with intentionally vulnerable machines or potentially malicious s
 My virtual machine has working network connectivity, internet access and secure SSH access from my Mac.
 
 I will continue using shared networking for general learning while keeping isolated security experiments as a separate future improvement.
-
----
-
-[Previous: Firewall Configuration](04-Firewall-Configuration.md) | [Project Overview](README.md) | [Next: Troubleshooting](06-Troubleshooting.md)
