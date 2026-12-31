@@ -1,6 +1,6 @@
 # Summary
 
-* [Cybersecurity Journey](home.md)
+* [Hardened](home.md)
 
 ## Roadmap
 

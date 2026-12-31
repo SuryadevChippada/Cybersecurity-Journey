@@ -1,10 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Cybersecurity Journey
+  title: Hardened
   structure:
     - type: space
       key: cybersecurity-journey
-      title: Cybersecurity Journey
+      title: Hardened
       path: cybersecurity-journey
       default: true
       content:

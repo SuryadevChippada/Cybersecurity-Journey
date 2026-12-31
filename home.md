@@ -3,7 +3,7 @@ icon: house
 description: Learn · Understand · Apply
 ---
 
-# Cybersecurity Journey
+# Hardened
 
 My personal cybersecurity learning journey as a Computer Science student at Technische Universität Darmstadt, following the 90 Days of Cybersecurity roadmap. This repository documents my learning, technical notes and practical experience.
 
