@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/openapi.yaml#/components/schemas/GitSyncSiteConfig
+site:
+  title: Cybersecurity Journey
+  structure:
+    - type: space
+      key: cybersecurity-journey
+      title: Cybersecurity Journey
+      path: cybersecurity-journey
+      default: true
+      content:
+        directory: ./
